@@ -1,2 +1,6 @@
-# Melany_Tienda2026
-Creacion de tienda para el curso desarrollo web y patrones
+# Melany Zuñiga Jimenez - TiendaTech
+
+**Estudiante:** Melany Zuñiga Jimenez  
+**Correo:** melany03azy@gmail.com
+
+Proyecto de tienda web para el curso de Desarrollo Web y Patrones Q2 2026.
